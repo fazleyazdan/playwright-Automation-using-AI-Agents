@@ -73,7 +73,7 @@ export default defineConfig({
   // },
 })
 
-```
+``` 
 
 #### testDir: './tests'
 * this is your test directory, if you run this command *npx playwright test* then all the test cases inside *./tests* directory will be executed.
